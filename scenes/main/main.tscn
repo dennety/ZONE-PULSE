@@ -1,16 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://cmain001"]
+[gd_scene format=3 uid="uid://cmain001"]
 
-[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2_hud"]
-[ext_resource type="PackedScene" path="res://scenes/levels/test_room.tscn" id="3_room"]
-[ext_resource type="Script" path="res://scripts/dialogue_controller.gd" id="4_dialogue"]
+[ext_resource type="Script" uid="uid://f6jkp7ynqxdj" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" uid="uid://chud001" path="res://scenes/ui/hud.tscn" id="2_hud"]
+[ext_resource type="PackedScene" uid="uid://ctestroom001" path="res://scenes/levels/test_room.tscn" id="3_room"]
+[ext_resource type="Script" uid="uid://cyisqu7w7dv6d" path="res://scripts/dialogue_controller.gd" id="4_dialogue"]
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=253862065]
 script = ExtResource("1_main")
 
-[node name="DialogueController" type="Node" parent="."]
+[node name="DialogueController" type="Node" parent="." unique_id=1986869067]
 script = ExtResource("4_dialogue")
 
-[node name="TestRoom" parent="." instance=ExtResource("3_room")]
+[node name="TestRoom" parent="." unique_id=749310971 instance=ExtResource("3_room")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014527321, 0, 0)
 
-[node name="HUD" parent="." instance=ExtResource("2_hud")]
+[node name="HUD" parent="." unique_id=530404812 instance=ExtResource("2_hud")]
